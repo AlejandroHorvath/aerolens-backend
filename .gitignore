@@ -1,0 +1,11 @@
+# envs & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# data
+*.csv
+data/
+API/data/
